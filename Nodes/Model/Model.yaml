@@ -1,0 +1,64 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: StrutturaPLC
+  Id: g=dc2bbac276587344f31eeeb8f0df799a
+  Supertype: BaseObjectType
+  Children:
+  - Name: Variable1
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Variable2
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Variable3
+    Type: BaseDataVariableType
+    DataType: Int32
+- Name: StrutturaPLC1
+  Id: g=e8060a32b079232faaf45d101f625312
+  Type: StrutturaPLC
+  Children:
+  - Name: Variable1
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 1
+  - Name: Variable2
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 2
+  - Name: Variable3
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 3
+- Name: StrutturaPLC2
+  Id: g=6bd32a89df771e0965b461c49ce42be2
+  Type: StrutturaPLC
+  Children:
+  - Name: Variable1
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 4
+  - Name: Variable2
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 5
+  - Name: Variable3
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 6
+- Name: StrutturaPLC3
+  Id: g=634fd9edba21a9f38f605dbc9d7f5f59
+  Type: StrutturaPLC
+  Children:
+  - Name: Variable1
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 7
+  - Name: Variable2
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 8
+  - Name: Variable3
+    Type: BaseDataVariableType
+    DataType: Int32
+    Value: 9
